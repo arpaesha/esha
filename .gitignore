@@ -1,0 +1,31 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+staticfiles/
+*.sqlite3
+
+# Migrations
+*/migrations/0*.py
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
